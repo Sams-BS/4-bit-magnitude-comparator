@@ -1,0 +1,9 @@
+# compiled C program
+comparator_check
+comparator_check.exe
+*.o
+bin/
+obj/
+
+HOW-TO-UPLOAD-TO-GITHUB.md
+*.zip

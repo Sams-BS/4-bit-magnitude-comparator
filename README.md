@@ -6,7 +6,7 @@ We designed a circuit that takes two 4-bit binary numbers, **A** and **B**, and 
 
 ![Circuit diagram](images/circuit-diagram.png)
 
-## Group 06
+## Group Members
 
 | Name | Student ID |
 |------|------------|

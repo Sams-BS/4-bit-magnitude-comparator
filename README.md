@@ -1,6 +1,6 @@
 # 4-bit Magnitude Comparator
 
-This is our group project for **CSE345 (Electrical Circuits)** at **East West University**, Summer 2025.
+This is our group project for **CSE345 (Digital Logic Design)** at **East West University**, Summer 2025.
 
 We designed a circuit that takes two 4-bit binary numbers, **A** and **B**, and tells you if A is bigger, equal or smaller than B. We first built and tested it in **Proteus**, then wired the real thing on a breadboard with 74xx logic ICs in the lab.
 
@@ -146,6 +146,6 @@ LEDs ->  A>B: 1   A=B: 0   A<B: 0
 ## Course info
 
 - **University:** East West University
-- **Course:** CSE345 - Electrical Circuits
+- **Course:** CSE345 - Digital Logic Design
 - **Semester:** Summer 2025
 - **Instructor:** Nishat Tasnim, Senior Lecturer, Dept. of CSE
